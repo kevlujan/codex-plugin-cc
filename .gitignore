@@ -148,3 +148,9 @@ vite.config.ts.timestamp-*
 
 output/
 plugins/codex/.generated/
+
+# pbkev editor media (kept local / in Drive, never committed)
+raw/
+references/
+exports/
+review/
