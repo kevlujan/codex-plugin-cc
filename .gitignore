@@ -148,3 +148,9 @@ vite.config.ts.timestamp-*
 
 output/
 plugins/codex/.generated/
+
+# Video editing media (kept local / in Drive, never in git)
+raw/
+references/
+exports/
+review/
